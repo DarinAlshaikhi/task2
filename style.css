@@ -1,0 +1,278 @@
+*{
+
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+
+}
+
+
+body{
+              
+
+    
+     justify-content: center;     
+ text-align:center;
+
+}
+
+
+
+  .TITLE-SIMPLE:hover{
+color: rgb(236, 149, 49);
+}
+
+
+  .TITLE-STANDARD:hover{
+color: rgb(14, 3, 173);
+}
+  .TITLE-ULTIMATE:hover{
+color: rgb(189, 15, 15);
+}
+
+
+
+
+.SIMPLE-BOX{
+
+
+border-radius: 20px;
+background-color: rgb(252, 243, 188);
+padding: 32px;
+margin: 30px;
+display:inline-block;
+margin-top: 70px;
+
+}
+
+
+
+
+.SIMPLE-BOX:hover{
+ transform: scale(1.1);
+  
+}
+
+
+.SIMPLE-BOX:hover .price-box1 {
+  color: white;
+  transition: color 0.3s ease;
+}
+
+
+.SIMPLE-BOX .add-btn1:hover {
+  background-color: rgb(227, 230, 150);
+  transition: color 0.3s ease;
+}
+
+.SIMPLE-BOX  *:not(.permonth1):not(.price-box1):not(.TITLE-SIMPLE):not(.add-btn1):hover{
+ transform: scale(1.1);
+  background-color: #f1f6fd;
+  
+}
+
+.price-box1{
+   color: rgb(0, 0, 0);
+
+background-color:rgb(251, 255, 2);
+border-radius: 95px;
+padding-top: 28px;
+margin-top: 3px;
+margin-bottom: 3px;
+width: 70px;
+height: 70px;
+margin-left: 33px;
+
+
+}
+
+
+.permonth1{
+
+font-size:small;
+color: #918787;
+
+}
+
+.add-btn1{
+border-radius: 5px;
+padding: 6px;
+color: rgb(0, 0, 0);
+font-weight: 100;
+background-color:rgb(251, 255, 2);
+width: 55px;
+margin-left: 40px;
+}
+
+
+
+
+
+.STANDARD-BOX{
+
+
+
+border-radius: 20px;
+
+background-color: rgb(218, 234, 250);
+outline-offset: 30px;
+padding: 32px;
+margin: 30px;
+ display:inline-block;
+margin-top: 70px;
+
+
+
+}
+
+
+.STANDARD-BOX:hover{
+
+   transform: scale(1.1);
+
+}
+
+.STANDARD-BOX:hover .price-box2 {
+  color: white;
+  transition: color 0.3s ease;
+}
+
+.STANDARD-BOX .add-btn2:hover {
+  background-color: rgb(136, 175, 201);
+  transition: color 0.3s ease;
+}
+
+
+.STANDARD-BOX *:not(.permonth2):not(.price-box2):not(.add-btn2):not(.TITLE-STANDARD):hover{
+
+   transform: scale(1.1);
+    background-color: #ffffff;
+
+}
+
+.permonth2{
+
+font-size:small;
+color: #918787;
+ 
+
+}
+
+.price-box2
+{
+    
+font-size: 16px;
+    color: rgb(0, 0, 0);
+background-color:rgb(38, 114, 38);
+border-radius: 95px;
+padding-top: 28px;
+margin-top: 3px;
+margin-bottom: 3px;
+width: 70px;
+height: 70px;
+margin-left: 33px;
+}
+
+
+
+.add-btn2{
+
+color: aliceblue;
+background-color:rgb(38, 114, 38);
+border-radius: 5px;
+padding: 6px;
+width: 55px;
+margin-left: 40px;
+font-weight: 100;
+}
+
+
+
+
+.ULTIMATE-BOX{
+
+
+
+border-radius: 20px;
+
+border-width: px;
+
+background-color: rgb(255, 215, 225);
+padding: 32px;
+margin: 30px;
+ display:inline-block;
+margin-top: 70px;
+
+
+}
+
+
+.ULTIMATE-BOX:hover{
+
+   
+   transform: scale(1.1);
+
+}
+
+.ULTIMATE-BOX:hover .price-box3 {
+  color: white;
+  transition: color 0.3s ease;
+}
+
+.ULTIMATE-BOX .add-btn3:hover {
+  background-color: rgb(236, 95, 95);
+  transition: color 0.3s ease;
+}
+
+.ULTIMATE-BOX  *:not(.permonth3):not(.price-box3):not(.TITLE-ULTIMATE):not(.add-btn3):hover{
+
+   
+   transform: scale(1.1);
+  background-color: #e0ebff;
+   
+
+}
+
+
+.permonth3{
+
+font-size:small;
+color: #918787;
+  /* margin-left:30px; */
+
+}
+
+.price-box3{
+
+    color: rgb(0, 0, 0);
+background-color:rgb(224, 56, 37);
+border-radius: 95px;
+padding-top: 28px;
+margin-top: 3px;
+margin-bottom: 3px;
+width: 70px;
+height: 70px;
+margin-left: 33px;
+
+     
+
+
+}
+
+
+
+.add-btn3{
+ /* margin-left:39px; */
+color: rgb(240, 248, 255);
+background-color:rgb(224, 56, 37);
+border-radius: 5px;
+padding: 2px;
+width: 55px;
+margin-left: 40px;
+font-weight: 100;
+
+}
+
+hr{
+border:1px solid #f4eeee;
+}
